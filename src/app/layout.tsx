@@ -4,6 +4,7 @@ import { Inter } from "next/font/google";
 import "@/styles/globals.css";
 import {ThemeProvider} from "@/components/ui/theme-provider";
 import Footer from "@/components/ui/footer";
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -26,6 +27,7 @@ export default function RootLayout({
           </main>
           <Footer/>
       </ThemeProvider>
+      <Analytics />
       </body>
     </html>
   );
